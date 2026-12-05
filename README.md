@@ -1,4 +1,4 @@
-### Hi, I'm Fulun — Founder of [LIANG LIVE Studio](https://lianglive.com)
+### Hi, I'm Bu — Founder of [LIANG LIVE Studio](https://lianglive.com)
 
 Independent builder focused on **AI-native desktop & web tools**, **agentic developer workflows**, and **generative interactive interfaces**.
 
@@ -11,5 +11,5 @@ Independent builder focused on **AI-native desktop & web tools**, **agentic deve
 
 #### Featured Work
 
-- **[lianglive.com](https://github.com/liangfulun3-cloud/liangfulun3-cloud.github.io)** — Zero-dependency generative Canvas 2D interactive studio experience with procedural botany, 3D-projected folios, and real-time koi physics.
+- **[lianglive.com](https://github.com/lianglive/studio)** — Zero-dependency generative Canvas 2D interactive studio experience with procedural botany, 3D-projected folios, and real-time koi physics.
 - *(More open-source macOS AI utilities & MCP tools shipping soon.)*
